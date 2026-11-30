@@ -21,8 +21,9 @@ fn main() {
     //let shaed = HashFunctions::h(&to_be_shaed);
     //println!("{:?}", shaed);
     
-    testbench_generators::create_ntt_testbench();
-    testbench_generators::create_ntt_inv_testbench();
+    //testbench_generators::create_ntt_testbench();
+    //testbench_generators::create_ntt_inv_testbench();
+    testbench_generators::create_multiply_ntts_testbench();
 
     let crypto = MlKemTypes::MlKem512.new();
     let (encryption_key, decryption_key) = crypto.key_gen();
